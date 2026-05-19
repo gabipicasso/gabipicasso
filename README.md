@@ -10,7 +10,6 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-- 💻 **Software Developer** enfocada en el desarrollo de soluciones eficientes.
 - 🎓 Estudiante de **La Tecnicatura universitaria en Programación** en la **UTN - FRGP** (Graduación estimada: Noviembre 2026).
 - 🚀 Persona proactiva con gran capacidad de adaptación y un enfoque constante en el aprendizaje de nuevas tecnologías.
 - 📍 Buenos Aires, Argentina.
